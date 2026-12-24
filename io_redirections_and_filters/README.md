@@ -8,3 +8,4 @@
 15-countthatword: counts lines containing bin in /etc/passwd
 16-whatsnext: displays root lines and 3 lines after them
 17-hidethisword: displays lines that do not contain bin
+18-letteronly: displays lines starting with a letter
