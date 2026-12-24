@@ -5,3 +5,4 @@
 12-newest_files: displays the 10 newest files
 13-unique: prints words that appear exactly once, sorted
 14-findthatword: displays lines containing root in /etc/passwd
+15-countthatword: counts lines containing bin in /etc/passwd
