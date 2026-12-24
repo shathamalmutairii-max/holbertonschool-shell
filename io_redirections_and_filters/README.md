@@ -11,3 +11,4 @@
 18-letteronly: displays lines starting with a letter
 19-AZ: replaces A with Z and c with e
 20-hiago: removes all letters c and C
+21-reverse: reverses its input
