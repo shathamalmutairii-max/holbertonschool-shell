@@ -5,3 +5,4 @@
 4-global_variables: lists environment variables
 5-local_variables: lists local and environment variables and functions
 6-create_local_variable: creates a local variable BEST
+7-create_global_variable: creates a global variable BEST
