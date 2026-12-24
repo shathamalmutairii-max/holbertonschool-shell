@@ -7,3 +7,4 @@
 6-create_local_variable: creates a local variable BEST
 7-create_global_variable: creates a global variable BEST
 8-true_knowledge: adds 128 to TRUEKNOWLEDGE
+9-divide_and_rule: divides POWER by DIVIDE
